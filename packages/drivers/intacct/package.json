@@ -1,0 +1,7 @@
+{
+  "name": "@sage-connectors/driver-intacct",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "src/capabilities.ts",
+  "dependencies": { "@sage-connectors/core": "0.0.1" }
+}
